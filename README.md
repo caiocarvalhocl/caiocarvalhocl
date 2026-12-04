@@ -19,7 +19,7 @@
 **🇺🇸 EN:** **Full Stack** Developer working with **Java, Spring Boot, Angular, and TypeScript**. At CISS S.A. I maintain and evolve critical sales and integration modules in retail ERP systems. In personal projects I build applications end to end, from REST APIs to SPAs. Seeking remote backend/full stack opportunities.
 
 - 🏢 **CISS S.A.** · Trainee Developer
-- 🎓 **Software Engineering** @ UTFPR (2023-2027)
+- 🎓 **Software Engineering** @ UTFPR (2023-2026)
 - 🌱 Learning: **Algorithms & Data Structures**
 - 💻 Environment: **Ubuntu**, with **Neovim** and **VS Code**
 - 📍 Dois Vizinhos - PR, Brazil
