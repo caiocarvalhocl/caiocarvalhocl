@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&random=false&width=600&lines=Ol%C3%A1%2C+eu+sou+Caio+Carvalho+%F0%9F%91%8B;Hello%2C+I'm+Caio+Carvalho+%F0%9F%91%8B;Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+Angular+%7C+TypeScript)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&random=false&width=600&lines=Ol%C3%A1%2C+eu+sou+Caio+Carvalho+%F0%9F%91%8B;Hello%2C+I'm+Caio+Carvalho+%F0%9F%91%8B;Backend+Java+Developer;Java+%7C+Spring+Boot+%7C+SQL%2FDB2+%7C+Angular)](https://git.io/typing-svg)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-caiocarvalhocl.dev-22C55E?style=for-the-badge&logo=google-chrome&logoColor=white)](https://caiocarvalhocl.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-caiocarvalhocl-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/caiocarvalhocl)
@@ -14,9 +14,9 @@
 
 ## 🇧🇷 Sobre Mim | 🇺🇸 About Me
 
-**🇧🇷 PT:** Desenvolvedor **Full Stack** com **Java, Spring Boot, Angular e TypeScript**. Na CISS S.A. mantenho e evoluo módulos críticos de vendas e integrações em sistemas ERP para varejo. Em projetos pessoais construo aplicações de ponta a ponta, de APIs REST a SPAs. Buscando oportunidades remotas em backend/full stack.
+**🇧🇷 PT:** Desenvolvedor **Backend Java** com **Spring Boot, DB2 e Angular**. Na CISS S.A. desenvolvo módulos de vendas e integrações em sistemas ERP de varejo e mantenho sistemas legados em produção. Em projetos pessoais construo aplicações completas, de APIs REST a SPAs. Buscando oportunidades remotas em backend Java, com interesse em dados e IA aplicada.
 
-**🇺🇸 EN:** **Full Stack** Developer working with **Java, Spring Boot, Angular, and TypeScript**. At CISS S.A. I maintain and evolve critical sales and integration modules in retail ERP systems. In personal projects I build applications end to end, from REST APIs to SPAs. Seeking remote backend/full stack opportunities.
+**🇺🇸 EN:** **Backend Java** developer working with **Spring Boot, DB2, and Angular**. At CISS S.A. I build sales modules and integrations in retail ERP systems and maintain legacy systems in production. In personal projects I build complete applications, from REST APIs to SPAs. Seeking remote backend Java opportunities, with an interest in data and applied AI.
 
 - 🏢 **CISS S.A.** · Trainee Developer
 - 🎓 **Software Engineering** @ UTFPR (2023-2026)
@@ -92,7 +92,6 @@
 [![DV Motos](https://github-readme-stats.vercel.app/api/pin/?username=caiocarvalhocl&repo=dvmotos&theme=dark&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=22C55E)](https://github.com/caiocarvalhocl/dvmotos)
 [![Job Hunter](https://github-readme-stats.vercel.app/api/pin/?username=caiocarvalhocl&repo=job-hunter&theme=dark&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=22C55E)](https://github.com/caiocarvalhocl/job-hunter)
 
-[![Restaurant Management](https://github-readme-stats.vercel.app/api/pin/?username=caiocarvalhocl&repo=Restaurant-Management&theme=dark&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=22C55E)](https://github.com/caiocarvalhocl/Restaurant-Management)
 [![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=caiocarvalhocl&repo=portifolio&theme=dark&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=22C55E)](https://github.com/caiocarvalhocl/portifolio)
 
 ---
@@ -101,7 +100,7 @@
 
 ### 💬 Let's Connect!
 
-*Open to remote Backend / Full Stack opportunities | Java · Spring Boot · Angular · TypeScript*
+*Open to remote Backend Java opportunities | Java · Spring Boot · SQL/DB2 · Angular*
 
 ![Wave](https://capsule-render.vercel.app/api?type=waving&color=22C55E&height=80&section=footer)
 
