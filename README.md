@@ -90,7 +90,6 @@
 ## 🚀 Featured Projects
 
 [![DV Motos](https://github-readme-stats.vercel.app/api/pin/?username=caiocarvalhocl&repo=dvmotos&theme=dark&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=22C55E)](https://github.com/caiocarvalhocl/dvmotos)
-[![Job Hunter](https://github-readme-stats.vercel.app/api/pin/?username=caiocarvalhocl&repo=job-hunter&theme=dark&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=22C55E)](https://github.com/caiocarvalhocl/job-hunter)
 
 [![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=caiocarvalhocl&repo=portifolio&theme=dark&hide_border=true&bg_color=0d1117&title_color=22C55E&icon_color=22C55E)](https://github.com/caiocarvalhocl/portifolio)
 
